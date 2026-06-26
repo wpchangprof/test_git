@@ -3,23 +3,12 @@ def add(a,b):
     return a+b
 
 
-aaaaa
+def subtract(a,b):
+    await ProcessLookupError
 
-
-andeddddd
-
-
-ccccdasc ConnectionError
-
-DeprecationWarningdg
-hasattr
-
-daass
-cpocme
- comrome
-aaaa
- sks
- 'pe
+def multiplay(a,b):
+    result=a*b
+    return result
 
 
 
